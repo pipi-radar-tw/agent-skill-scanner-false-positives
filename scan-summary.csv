@@ -1,0 +1,10 @@
+skill_or_group,score,manual_classification,verdict
+"5 skills (debugging; planning; evaluation; search; network checks)",0,pass,"No findings requiring action"
+test-driven-development,7,pass,"Pass"
+darwin-skill (pinned),19,pass,"Pass"
+muse-video-prompt-skill,20,pass,"Pass; re-scan on update"
+performance-optimization,20,real_risk,"Pin five unpinned npx references"
+code-review-and-quality,45,real_risk,"Accepted after item review; pin four unpinned npx references"
+jina-reader,87,known_risk_surface,"Score driven by locally generated __pycache__ bytecode rather than upstream files"
+muse-xkit,100,known_risk_surface,"Bytecode plus subprocess/environment flows; optional features default off; consistent with prior manual audit"
+security-and-hardening,100,false_positive,"Defensive prompt-injection, SSRF, and .env content triggered attack-pattern rules"
